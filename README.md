@@ -1,4 +1,4 @@
-# 📦 FMCG Supply Chain Analytics Project
+# 📦 Multi-SKU Demand Planning & Inventory Optimization Model
 
 An end-to-end supply chain analytics solution simulating a real-world FMCG environment — covering demand forecasting, inventory planning, bullwhip analysis, and S&OP planning — built entirely in Microsoft Excel with an interactive Power BI dashboard.
 
